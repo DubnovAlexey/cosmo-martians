@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentCommitMessageProject"><![CDATA[{
+  "mode": "CUSTOM",
+  "instruction": "Пиши сообщение коммита только на русском языке.\nПервая строка: «тип: что сделать», до 72 знаков, без точки. Тип — одно английское слово: feat, fix, docs, style, refactor, test, perf, chore, assets. После двоеточия — по-русски, глаголом в неопределённой форме, как в истории: «добавить…», «исправить…», «перенести…».\nЕсли изменений несколько — пустая строка, потом список через «- », по строке на изменение: что и зачем, простыми словами.\nИмена файлов, классов, функций, настроек и команд оставляй латиницей как есть: `main.js`, `package.json`.\nНе выдумывай того, чего нет в изменениях. Без пустых слов вроде «улучшения» и «правки»."
+}]]></component>
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
   </component>
